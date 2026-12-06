@@ -12,15 +12,8 @@ Medí las cuatro métricas sobre el historial real del pipeline de `AUY1102-EP3-
 
 **Nivel del equipo: élite en las cuatro métricas.** El CFR de 0 % no es suerte: las dos corridas
 rojas fueron del pipeline, no de producción, y bloquearon el merge antes de que el error llegara al
-sitio publicado. Es exactamente lo que se espera de un guardia automático.
+sitio publicado.
 
-**Salvedad honesta:** la muestra es de una sola sesión de trabajo, y DORA pide una ventana de 30 días
-para que el número signifique algo. Con esa base, las cuatro métricas quedan en élite, pero el dato
-todavía es frágil.
-
-**Acción concreta para la métrica más débil:** el punto flojo no es ninguna de las cuatro, sino la
-cobertura que las sostiene. Voy a medir 30 días seguidos y a agregar pruebas de integración al sitio,
-porque hoy el pipeline solo prueba la calculadora.
-
-- **Cómic:** [`comic/comic-04.png`](comic/comic-04.png) (también en PDF).
-- **Evidencias:** [`evidencias/`](evidencias/) con la lista de despliegues, las corridas en JSON y las capturas de la pestaña Actions.
+**Salvedad:** la muestra es de una sola sesión de trabajo y DORA pide una ventana de 30 días, así
+que el dato todavía es frágil. La acción para la métrica más débil es medir 30 días seguidos y
+agregar pruebas de integración al sitio, porque hoy el pipeline solo prueba la calculadora.
