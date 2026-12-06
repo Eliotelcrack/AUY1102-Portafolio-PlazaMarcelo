@@ -1,0 +1,6 @@
+$ gh api repos/Eliotelcrack/AUY1102-Pipeline/code-scanning/alerts --jq ".[] | \"\(.number) [\(.state)] \(.rule.id)  \(.most_recent_instance.location.path)\""
+2 [fixed] js/clear-text-logging  src/quality/insecure-2-object.ts
+1 [fixed] js/code-injection  src/quality/insecure-1-object.ts
+
+$ gh api repos/Eliotelcrack/AUY1102-Pipeline/code-scanning/alerts/1 --jq "{regla: .rule.id, severidad: .rule.severity, estado: .state, corregida: .fixed_at, commit: .most_recent_instance.commit_sha[0:7]}"
+{"commit":"d0e95b4","corregida":"2026-12-06T15:13:12Z","estado":"fixed","regla":"js/code-injection","severidad":"error"}
