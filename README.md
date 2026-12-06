@@ -2,10 +2,10 @@
 
 **Marcelo Plaza** · Ciclo de Vida del Software (AUY1102) · DuocUC · diciembre de 2026
 
-Reuní en este repositorio las cinco prácticas del semestre y conté cada una como un cómic.
-La idea no es mostrar solo el resultado: cada viñeta cuenta el problema, lo que hice, la
-herramienta que usé y qué pasó, incluido lo que salió mal y cómo lo resolví. Cada carpeta
-trae su cómic, sus evidencias reales y un README corto con el resumen de la práctica.
+Este repositorio junta las cinco prácticas del semestre. En vez de dejar solo los archivos, conté
+cada una como un cómic: qué problema había, qué hice, con qué herramienta y qué resultó. También
+quedaron los errores, porque casi todo lo que aprendí salió de ahí. Cada carpeta tiene su cómic,
+las evidencias de las corridas reales y un README con el resumen.
 
 | N° | Práctica | Cómic | Evidencias |
 |----|----------|-------|------------|
@@ -17,7 +17,6 @@ trae su cómic, sus evidencias reales y un README corto con el resumen de la pr�
 
 ## Declaración de uso de IA
 
-Las ilustraciones de los cómics (personajes e íconos) y la maqueta de las viñetas se armaron con
-ayuda de inteligencia artificial a partir de capturas y salidas reales de mi trabajo. Las capturas
-de terminal y de GitHub que aparecen en las viñetas son de ejecuciones y páginas reales; el código,
-las pruebas y los datos son de mi repositorio.
+Las ilustraciones (el personaje, el robot y los íconos) y la maqueta de las viñetas las armé con
+ayuda de inteligencia artificial. Las capturas de terminal y de GitHub son de corridas y páginas
+reales. El código, las pruebas y los datos son de mi repositorio.
