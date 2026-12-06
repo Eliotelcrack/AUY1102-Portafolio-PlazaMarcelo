@@ -1,0 +1,18 @@
+[
+  {
+    "numero": 2,
+    "regla": "js/clear-text-logging",
+    "severidad": "error",
+    "estado": "fixed",
+    "archivo": "src/quality/insecure-2-object.ts",
+    "herramienta": "CodeQL"
+  },
+  {
+    "numero": 1,
+    "regla": "js/code-injection",
+    "severidad": "error",
+    "estado": "fixed",
+    "archivo": "src/quality/insecure-1-object.ts",
+    "herramienta": "CodeQL"
+  }
+]

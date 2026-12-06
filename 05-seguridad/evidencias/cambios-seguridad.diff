@@ -1,0 +1,94 @@
+diff --git a/src/index.ts b/src/index.ts
+index 1ffa32f..6b0b31d 100644
+--- a/src/index.ts
++++ b/src/index.ts
+@@ -1,13 +1,20 @@
+ export * from './value-object';
+ 
+-const apiKey = "12345-abcde-67890-fghij";
+-const githubToken = "ghp_1234567890abcdefghijklmnopqrstuvwx";
++/**
++ * Las credenciales se leen desde variables de entorno: nunca se escriben
++ * en el codigo ni se suben al repositorio.
++ *
++ * La funcion no se ejecuta al importar el paquete. Antes, importar `src`
++ * disparaba una peticion HTTP y en Node 14 reventaba con
++ * `ReferenceError: fetch is not defined`, arrastrando a todas las suites.
++ */
++export function fetchData(apiKey = process.env.API_KEY): void {
++  if (!apiKey) {
++    throw new Error('Falta la variable de entorno API_KEY');
++  }
+ 
+-function fetchData() {
+-    fetch(`https://api.example.com/data?api_key=${apiKey}`)
+-        .then(response => response.json())
+-        .then(data => console.log(data))
+-        .catch(error => console.error('Error:', error));
++  fetch(`https://api.example.com/data?api_key=${apiKey}`)
++    .then((response) => response.json())
++    .then((data) => console.log(data))
++    .catch((error) => console.error('Error:', error));
+ }
+-
+-fetchData();
+\ No newline at end of file
+diff --git a/src/quality/insecure-1-object.ts b/src/quality/insecure-1-object.ts
+index 77cc30e..3dccc0c 100644
+--- a/src/quality/insecure-1-object.ts
++++ b/src/quality/insecure-1-object.ts
+@@ -7,7 +7,10 @@ const app = express();
+ app.use(bodyParser.urlencoded({ extended: true }));
+ 
+ app.post('/', (req, res) => {
+-  const input = req.body.username;
++  // El dato del usuario se pasa como variable a la plantilla en vez de
++  // concatenarlo dentro del codigo de la plantilla. Asi Pug lo escapa y
++  // ya no se puede inyectar codigo (antes: alerta js/code-injection).
++  const username = String(req.body.username ?? '');
+   const template = `
+ doctype
+ html
+@@ -15,11 +18,12 @@ head
+     title= 'Hello world'
+ body
+     form(action='/' method='post')
+-        input#username.form-control(type='text' name='username' value='${input}')
++        input#username.form-control(type='text' name='username' value=username)
+         button.btn.btn-primary(type='submit') Submit
+-    p Hello ${input}`;
+-  const fn = pug.compile(template);
+-  const html = fn();
++    p Hello #{username}`;
++
++  const html = pug.render(template, { username });
++
+   res.send(html);
+ });
+ 
+diff --git a/src/quality/insecure-2-object.ts b/src/quality/insecure-2-object.ts
+index 305fdf5..b76584b 100644
+--- a/src/quality/insecure-2-object.ts
++++ b/src/quality/insecure-2-object.ts
+@@ -19,14 +19,15 @@ const data = JSON.parse(req.body);
+ 
+ // Credenciales
+ 
+-const dbPassword = 'password123';
+-// const apiSecretKey = 'supersecretkey123'; // No usar en producción
++const dbPassword = process.env.DB_PASSWORD ?? '';
++// const apiSecretKey = process.env.API_SECRET_KEY; // Nunca en el codigo
+ const config = {
+-  dbUsername: 'admin',
+-  dbPassword: 'password123',
+-  apiKey: 'abc123',
++  dbUsername: process.env.DB_USERNAME ?? 'admin',
++  dbPassword: process.env.DB_PASSWORD ?? '',
++  apiKey: process.env.API_KEY,
+ };
+ 
+ const hashedPassword = hash('password123');
+ 
+-console.log(`Error: La contraseña ${dbPassword} no es válida`);
++// Nunca se registra la contrasena ni el valor de un secreto en el log.
++console.error('Error: la contrasena ingresada no es valida');

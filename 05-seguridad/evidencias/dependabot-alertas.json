@@ -1,0 +1,125 @@
+{
+  "abiertas": 67,
+  "detalle": [
+    {
+      "numero": 125,
+      "paquete": "glob",
+      "severidad": "medium",
+      "estado": "open"
+    },
+    {
+      "numero": 124,
+      "paquete": "cross-spawn",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 123,
+      "paquete": "cross-spawn",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 122,
+      "paquete": "cross-spawn",
+      "severidad": "critical",
+      "estado": "open"
+    },
+    {
+      "numero": 121,
+      "paquete": "cross-spawn",
+      "severidad": "critical",
+      "estado": "open"
+    },
+    {
+      "numero": 117,
+      "paquete": "tar",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 116,
+      "paquete": "tar",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 115,
+      "paquete": "tar",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 114,
+      "paquete": "tar",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 113,
+      "paquete": "tar",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 112,
+      "paquete": "tar",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 111,
+      "paquete": "tar",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 110,
+      "paquete": "tar",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 109,
+      "paquete": "minimatch",
+      "severidad": "medium",
+      "estado": "open"
+    },
+    {
+      "numero": 108,
+      "paquete": "minimatch",
+      "severidad": "medium",
+      "estado": "open"
+    },
+    {
+      "numero": 107,
+      "paquete": "lodash-es",
+      "severidad": "medium",
+      "estado": "open"
+    },
+    {
+      "numero": 105,
+      "paquete": "decode-uri-component",
+      "severidad": "high",
+      "estado": "open"
+    },
+    {
+      "numero": 103,
+      "paquete": "postcss-selector-parser",
+      "severidad": "medium",
+      "estado": "open"
+    },
+    {
+      "numero": 101,
+      "paquete": "handlebars",
+      "severidad": "critical",
+      "estado": "open"
+    },
+    {
+      "numero": 100,
+      "paquete": "handlebars",
+      "severidad": "medium",
+      "estado": "open"
+    }
+  ]
+}
