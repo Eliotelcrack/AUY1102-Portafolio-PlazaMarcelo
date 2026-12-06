@@ -1,23 +1,10 @@
 # Práctica 5 · Seguridad en el pipeline (Guía 3.2.4)
 
-Activé las tres capas sobre el repositorio `AUY1102-Pipeline` y dejé CodeQL corriendo en cada push
-y en cada pull request. **CodeQL encontró dos alertas reales, ambas de severidad `error`, y las dos
-quedaron en `fixed`:**
+Activé CodeQL, Dependabot y Secret scanning en el repositorio `AUY1102-Pipeline`, con CodeQL
+corriendo en cada push y en cada pull request. CodeQL encontró dos alertas de severidad `error`
+—una inyección de código en una plantilla Pug y una contraseña impresa en el log— y las dos
+quedaron en `fixed` con su commit de corrección. En el mismo pull request #2 salieron del código
+las credenciales escritas a mano. Dependabot mantiene 67 alertas abiertas de dependencias
+transitivas (deuda pendiente) y Secret scanning no tiene alertas porque el token está truncado.
 
-| # | Regla | Archivo | Qué pasaba |
-|---|-------|---------|------------|
-| 1 | `js/code-injection` | `src/quality/insecure-1-object.ts` | El `username` del formulario se concatenaba dentro del código de la plantilla Pug, así que un input podía inyectar plantilla. Ahora se pasa como variable a `pug.render()` y Pug lo escapa. |
-| 2 | `js/clear-text-logging` | `src/quality/insecure-2-object.ts` | Un `console.log` imprimía `dbPassword` en texto plano. Se quita la contraseña del log y las credenciales pasan a `process.env`. |
-
-En el mismo trabajo saqué del código una `apiKey` y un token de GitHub que estaban escritos a mano
-en `src/index.ts`, y quité la llamada a `fetch` que se ejecutaba al importar el paquete (rompía 6
-suites del pipeline en Node 14). Todo entró por el pull request #2, con los checks en verde.
-
-**Dependabot:** quedan 67 alertas abiertas en dependencias transitivas del lockfile (37 altas y 5
-críticas: `tar`, `handlebars`, `js-yaml`). No las actualicé porque regenerar el lockfile cambia el
-build completo; queda como deuda técnica pendiente.
-
-**Secret scanning:** activo con *push protection*. No hay alertas: el token que estaba en el código
-está truncado y no corresponde a una credencial válida.
-
-Repositorio: <https://github.com/Eliotelcrack/AUY1102-Pipeline> — rama `practica/05-seguridad`, pull request #2.
+Detalle de cada alerta: [`evidencias/alertas.md`](evidencias/alertas.md)
