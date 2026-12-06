@@ -1,0 +1,12 @@
+PASS pkg-value-object test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts
+  DateValueObject
+    validacion de la fecha
+      √ deberia aceptar una fecha valida sin lanzar error (3 ms)
+      √ deberia guardar la fecha valida en formato ISO (1 ms)
+      √ deberia lanzar error cuando la fecha no existe (6 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        0.328 s, estimated 1 s
+Ran all test suites matching /test\\value-object\\primitives\\DateValueObject/i.

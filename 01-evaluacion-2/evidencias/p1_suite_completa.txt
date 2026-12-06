@@ -1,0 +1,161 @@
+PASS pkg-value-object test/value-object/primitives/NumberValueObject/isSmallerThan.test.ts
+PASS pkg-value-object test/value-object/primitives/NumberValueObject/isBiggerThan.test.ts
+PASS pkg-value-object test/value-object/primitives/NumberValueObject/equalsTo.test.ts
+PASS pkg-value-object test/value-object/primitives/StringValueObject/equalsTo.test.ts
+PASS pkg-value-object test/value-object/primitives/StringValueObject/differentTo.test.ts
+
+  ●  Cannot log after tests are done. Did you forget to wait for something async in your test?
+    Attempted to log "Error: [TypeError: fetch failed] {
+      [cause]: Error: getaddrinfo ENOTFOUND api.example.com
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+        errno: -3008,
+        code: 'ENOTFOUND',
+        syscall: 'getaddrinfo',
+        hostname: 'api.example.com'
+      }
+    }".
+
+    [0m[0m
+
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+          errno: -3008,
+          code: 'ENOTFOUND',
+          syscall: 'getaddrinfo',
+          hostname: 'api.example.com'
+        }
+      }".
+      at console.error (node_modules/@jest/console/build/BufferedConsole.js:127:10)
+      at src/index.ts:20:150
+
+
+  ●  Cannot log after tests are done. Did you forget to wait for something async in your test?
+    Attempted to log "Error: [TypeError: fetch failed] {
+      [cause]: Error: getaddrinfo ENOTFOUND api.example.com
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+        errno: -3008,
+        code: 'ENOTFOUND',
+        syscall: 'getaddrinfo',
+        hostname: 'api.example.com'
+      }
+    }".
+
+    [0m[0m
+
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+          errno: -3008,
+          code: 'ENOTFOUND',
+          syscall: 'getaddrinfo',
+          hostname: 'api.example.com'
+        }
+      }".
+      at console.error (node_modules/@jest/console/build/BufferedConsole.js:127:10)
+      at src/index.ts:20:150
+
+PASS pkg-value-object test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts
+PASS pkg-value-object test/value-object/primitives/EnumValueObject/checkValueIsValid.test.ts
+PASS pkg-value-object test/value-object/primitives/StringValueObject/isEmpty.test.ts
+PASS pkg-value-object test/value-object/primitives/StringValueObject/hasMoreCharacterThan.test.ts
+PASS pkg-value-object test/value-object/primitives/StringValueObject/hasLessCharacterThan.test.ts
+PASS pkg-value-object test/value-object/primitives/StringValueObject/toString.test.ts
+
+  ●  Cannot log after tests are done. Did you forget to wait for something async in your test?
+    Attempted to log "Error: [TypeError: fetch failed] {
+      [cause]: Error: getaddrinfo ENOTFOUND api.example.com
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+        errno: -3008,
+        code: 'ENOTFOUND',
+        syscall: 'getaddrinfo',
+        hostname: 'api.example.com'
+      }
+    }".
+
+    [0m[0m
+
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+          errno: -3008,
+          code: 'ENOTFOUND',
+          syscall: 'getaddrinfo',
+          hostname: 'api.example.com'
+        }
+      }".
+      at console.error (node_modules/@jest/console/build/BufferedConsole.js:127:10)
+      at src/index.ts:20:150
+
+
+  ●  Cannot log after tests are done. Did you forget to wait for something async in your test?
+    Attempted to log "Error: [TypeError: fetch failed] {
+      [cause]: Error: getaddrinfo ENOTFOUND api.example.com
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+        errno: -3008,
+        code: 'ENOTFOUND',
+        syscall: 'getaddrinfo',
+        hostname: 'api.example.com'
+      }
+    }".
+
+    [0m[0m
+
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+          errno: -3008,
+          code: 'ENOTFOUND',
+          syscall: 'getaddrinfo',
+          hostname: 'api.example.com'
+        }
+      }".
+      at console.error (node_modules/@jest/console/build/BufferedConsole.js:127:10)
+      at src/index.ts:20:150
+
+
+  ●  Cannot log after tests are done. Did you forget to wait for something async in your test?
+    Attempted to log "Error: [TypeError: fetch failed] {
+      [cause]: Error: getaddrinfo ENOTFOUND api.example.com
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+        errno: -3008,
+        code: 'ENOTFOUND',
+        syscall: 'getaddrinfo',
+        hostname: 'api.example.com'
+      }
+    }".
+
+    [0m[0m
+
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+          errno: -3008,
+          code: 'ENOTFOUND',
+          syscall: 'getaddrinfo',
+          hostname: 'api.example.com'
+        }
+      }".
+      at console.error (node_modules/@jest/console/build/BufferedConsole.js:127:10)
+      at src/index.ts:20:150
+
+
+  ●  Cannot log after tests are done. Did you forget to wait for something async in your test?
+    Attempted to log "Error: [TypeError: fetch failed] {
+      [cause]: Error: getaddrinfo ENOTFOUND api.example.com
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+        errno: -3008,
+        code: 'ENOTFOUND',
+        syscall: 'getaddrinfo',
+        hostname: 'api.example.com'
+      }
+    }".
+
+    [0m[0m
+
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {
+          errno: -3008,
+          code: 'ENOTFOUND',
+          syscall: 'getaddrinfo',
+          hostname: 'api.example.com'
+        }
+      }".
+      at console.error (node_modules/@jest/console/build/BufferedConsole.js:127:10)
+      at src/index.ts:20:150
+
+
+Test Suites: 11 passed, 11 total
+Tests:       21 passed, 21 total
+Snapshots:   0 total
+Time:        4.532 s, estimated 5 s
+Ran all test suites.
