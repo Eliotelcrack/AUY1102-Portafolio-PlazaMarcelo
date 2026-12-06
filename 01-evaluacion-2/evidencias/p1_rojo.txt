@@ -1,0 +1,79 @@
+FAIL pkg-value-object test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts
+  DateValueObject
+    validacion de la fecha
+      × deberia aceptar una fecha valida sin lanzar error (19 ms)
+      × deberia guardar la fecha valida en formato ISO
+      × deberia lanzar error cuando la fecha no existe (2 ms)
+
+  ● DateValueObject › validacion de la fecha › deberia aceptar una fecha valida sin lanzar error
+
+    expect(received).not.toThrow()
+
+    Error name:    "Error"
+    Error message: "La fecha 1990-05-12 no es valida"
+
+        [0m [90m  7 |[39m
+         [90m  8 |[39m   [36mprotected[39m throwErrorForInvalidDate(value[33m:[39m string)[33m:[39m [36mvoid[39m {
+        [31m[1m>[22m[39m[90m  9 |[39m     [36mthrow[39m [36mnew[39m [33mError[39m([32m`La fecha ${value} no es valida`[39m)[33m;[39m
+         [90m    |[39m           [31m[1m^[22m[39m
+         [90m 10 |[39m   }
+         [90m 11 |[39m }
+         [90m 12 |[39m[0m
+
+      at BirthDate.throwErrorForInvalidDate (test/value-object/primitives/DateValueObject/__mocks__/BirthDate.ts:9:11)
+      at BirthDate.throwErrorForInvalidDate [as checkDateIsValue] (src/value-object/primitives/date-value-object.ts:14:12)
+      at new checkDateIsValue (src/value-object/primitives/date-value-object.ts:8:10)
+      at new BirthDate (test/value-object/primitives/DateValueObject/__mocks__/BirthDate.ts:5:5)
+      at test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts:6:20
+      at Object.<anonymous> (node_modules/expect/build/toThrowMatchers.js:74:11)
+      at Object.throwingMatcher [as toThrow] (node_modules/expect/build/index.js:320:21)
+      at Object.toThrow (test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts:6:53)
+      at Object.toThrow (test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts:6:53)
+
+  ● DateValueObject › validacion de la fecha › deberia guardar la fecha valida en formato ISO
+
+    La fecha 1990-05-12 no es valida
+
+    [0m [90m  7 |[39m
+     [90m  8 |[39m   [36mprotected[39m throwErrorForInvalidDate(value[33m:[39m string)[33m:[39m [36mvoid[39m {
+    [31m[1m>[22m[39m[90m  9 |[39m     [36mthrow[39m [36mnew[39m [33mError[39m([32m`La fecha ${value} no es valida`[39m)[33m;[39m
+     [90m    |[39m           [31m[1m^[22m[39m
+     [90m 10 |[39m   }
+     [90m 11 |[39m }
+     [90m 12 |[39m[0m
+
+      at BirthDate.throwErrorForInvalidDate (test/value-object/primitives/DateValueObject/__mocks__/BirthDate.ts:9:11)
+      at BirthDate.throwErrorForInvalidDate [as checkDateIsValue] (src/value-object/primitives/date-value-object.ts:14:12)
+      at new checkDateIsValue (src/value-object/primitives/date-value-object.ts:8:10)
+      at new BirthDate (test/value-object/primitives/DateValueObject/__mocks__/BirthDate.ts:5:5)
+      at Object.<anonymous> (test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts:10:25)
+
+  ● DateValueObject › validacion de la fecha › deberia lanzar error cuando la fecha no existe
+
+    expect(received).toThrow(expected)
+
+    Expected substring: "La fecha no-es-una-fecha no es valida"
+    Received message:   "Invalid time value"
+
+        [0m [90m 17 |[39m
+         [90m 18 |[39m   [36mpublic[39m format(date[33m:[39m string)[33m:[39m string {
+        [31m[1m>[22m[39m[90m 19 |[39m     [36mreturn[39m [36mnew[39m [33mDate[39m(date)[33m.[39mtoISOString()[33m;[39m
+         [90m    |[39m                           [31m[1m^[22m[39m
+         [90m 20 |[39m   }
+         [90m 21 |[39m
+         [90m 22 |[39m   [36mpublic[39m isBetweenTheDates(startDate[33m:[39m string[33m,[39m lastDate[33m:[39m string)[33m:[39m boolean {[0m
+
+      at BirthDate.toISOString [as format] (src/value-object/primitives/date-value-object.ts:19:27)
+      at new format (src/value-object/primitives/date-value-object.ts:9:23)
+      at new BirthDate (test/value-object/primitives/DateValueObject/__mocks__/BirthDate.ts:5:5)
+      at test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts:16:20
+      at Object.<anonymous> (node_modules/expect/build/toThrowMatchers.js:74:11)
+      at Object.throwingMatcher [as toThrow] (node_modules/expect/build/index.js:320:21)
+      at Object.toThrow (test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts:16:54)
+      at Object.toThrow (test/value-object/primitives/DateValueObject/checkDateIsValid.test.ts:16:54)
+
+Test Suites: 1 failed, 1 total
+Tests:       3 failed, 3 total
+Snapshots:   0 total
+Time:        0.336 s, estimated 1 s
+Ran all test suites matching /test\\value-object\\primitives\\DateValueObject/i.
