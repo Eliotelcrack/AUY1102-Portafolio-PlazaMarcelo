@@ -12,3 +12,7 @@ se puso rojo, bloqueó el merge, y después de corregir volvió a verde con las 
 - **Cómic:** [`comic/comic-03.png`](comic/comic-03.png) (también en PDF).
 - **Evidencias:** [`evidencias/`](evidencias/) con el `.yml`, la captura de la ejecución en rojo y en verde y el historial de corridas en JSON.
 - **Dónde corre:** <https://github.com/Eliotelcrack/AUY1102-EP3-Eliotelcrack/actions>
+
+Además, este mismo repositorio trae un workflow propio (`.github/workflows/validar-portafolio.yml`)
+que en cada push revisa que las cinco carpetas estén completas: README, cómic y al menos tres
+evidencias por práctica.
